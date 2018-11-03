@@ -1,0 +1,153 @@
+# Gradebook Task List
+
+Team members shall place their name next to a task item that they are claiming. Members should only claim items that can reasonable expect to do within an appropriate time frame. Once an item is completed, a corresponding change should be pushed to the repo. Once several related changes are completed, a pull request should be opened to merge the changed into the default branch. Once that is merged, the checkbox next to the task item should be filled in.
+
+## M6
+Add group roles to Gradebook
+For development purposes, role names will have an alpha_ prefix. This prefix should be removed before release. These roles should be assigned to users when they are created (for example, inside the function addStudent().
+* 	[ ] alpha_GB_Student
+* 	[ ] alpha_GB_Instructor
+* 	[ ] alpha_GB_Registrar
+* 	[ ] alpha_GB_RegistrarAdmin
+* 	[ ] alpha_GB_Admissions
+* 	[ ] alpha_GB_DBAdmin
+
+Update Access Controls on Tables
+
+Access for each table should be only through functions, though GB_DBAdmin and superusers can directly access and modify the tables. Ultimately, the tables would be owned by the gradebook role, though for development they will likely be set to be owned by the alpha role.
+
+* 	[ ] Course
+* 	[ ] Season
+* 	[ ] Term
+* 	[ ] SignificantDate
+* 	[ ] Instructor
+* 	[ ] Section
+* 	[ ] Grade
+* 	[ ] Section_GradeTier
+* 	[ ] Student
+* 	[ ] Major
+* 	[ ] Student_Major
+* 	[ ] Enrollee
+* 	[ ] AttendanceStatus
+* 	[ ] AttendanceRecord
+* 	[ ] Section_AssessmentComponent
+* 	[ ] Section_AssessmentItem
+* 	[ ] Enrollee_AssessmentItem
+
+Update Access Controls on Existing DB Functions
+
+addAttendanceMgmt.sql:
+* 	[ ] getScheduleDates(startDate DATE, endDate DATE, schedule VARCHAR(7)) Anyone
+* 	[ ] getAttendance(sectionID INT) GB_Instructor, GB_Registrar, GB_DBAdmin
+* 	[ ] getAttendance(year NUMERIC(4,0), seasonIdentification VARCHAR(20), course VARCHAR(8), sectionNumber VARCHAR(3) GB_Instructor, GB_Registrar, GB_DBAdmin
+
+addInstructorMgmt.sql: All Gradebook users except for Students (they can access similar information through section information)
+
+* 	[ ] getInstructors()
+* 	[ ] getInstructor(Email Gradebook.Instructor.Email%TYPE)
+* 	[ ] getInstructor(instructorID INT)
+* 	[ ] getInstructorYears(instructorID INT)
+* 	[ ] getInstructorSeasons(instructorID INT, year NUMERIC(4,0))
+* 	[ ] getInstructorCourses(instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0))
+* 	[ ] getInstructorSections(instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0))
+* 	[ ] getInstructorSections(instructorID INT, instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0), courseNumber VARCHAR(8))
+
+addSeasonMgmt.sql: Anyone
+
+* 	[ ] getSeason(seasonIdentification VARCHAR(20))
+* 	[ ] getSeason(seasonOrder NUMERIC(1,0))
+* 	[ ] getSeasonOrder(seasonIdentification VARCHAR(20))
+
+addSectionMgmt.sql: Anyone
+
+* 	[ ] getSectionID(year NUMERIC(4,0), seasonIdentification VARCHAR(20), course VARCHAR(8), sectionNumber VARCHAR(3))
+* 	[ ] getSectionID(year NUMERIC(4,0), seasonOrder NUMERIC(1,0), course VARCHAR(8), sectionNumber VARCHAR(3))
+* 	[ ] getSection(year NUMERIC(4,0), seasonIdentification VARCHAR(20), course VARCHAR(8), sectionNumber VARCHAR(3))
+* 	[ ] getSection(year NUMERIC(4,0), seasonOrder NUMERIC(1,0), course VARCHAR(8), sectionNumber VARCHAR(3))
+
+Implement DB Functions (with unit tests where appropriate)
+
+* 	[ ] getStudentYears(studentID)
+* 	[ ] getYearsAsStudent()
+* 	[ ] getStudentSeasons(studentID, year)
+* 	[ ] getSeasonsAsStudent(year)
+* 	[ ] listSeasons()
+* 	[ ] addSignificantDate(term, date, name, closureStatus, reason)
+* 	[ ] getTermID(year, season)
+* 	[ ] getTermStart(termID)
+* 	[ ] getTermEnd(termID)
+* 	[ ] getSignificantDates(termID)
+* 	[ ] getTermCourseCount(termID)
+* 	[ ] getTermSectionCount(termID)
+* 	[ ] getTermInstructorCount(termID)
+* 	[ ] getTermStudentCount(termID)
+* 	[ ] getTermSections(termID)
+* 	[ ] getTermSectionsReport(termID)
+* 	[ ] addCourse(name, defaultTitle)
+* 	[ ] changeCourseDefaultTitle(courseName)
+* 	[ ] searchCourseTitle(title)
+* 	[ ] searchSectionTitles(termID, title)
+* 	[ ] getCourseDefaultTitle(courseNumber)
+* 	[ ] updateCourseName(number, title)
+* 	[ ] showCoursesByYear(year)
+* 	[ ] showCoursesByTerm(term)
+* 	[ ] addStudent(fName, mName, lName, schoolIssuedID, email, year)
+* 	[ ] assignMajor(student, major)
+* 	[ ] revokeMajor(student, major)
+* 	[ ] searchStudent(fname, mName, lName)
+* 	[ ] getStudentID(schoolIssuedID)
+* 	[ ] getMyStudentID()
+* 	[ ] getStudentIDbyIssuedID(ID)
+* 	[ ] getStudentIDbyEmail(email)
+* 	[ ] getStudent(schoolIssuedID)
+* 	[ ] assignMidtermGrade(student, midtermGradeAwarded)
+* 	[ ] assignFinalGrade(student, midtermGradeAwarded)
+* 	[ ] getSectionID(term, courseNumber, sectionNumber)
+* 	[ ] getSectionID(term, CRN)
+* 	[ ] getSection(sectionID)
+
+## M7
+
+Requirements that need Middleware
+ * 	5.1 (Read)
+* 	[ ] Expand existing /years endpoint to also return student years when called by a student, and all institutional years when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing)
+ * 	5.2 (Read)
+* 	[ ] Expand existing /seasons endpoint to also return student season when called by a student, and all institutional seasons for the given year when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing)
+ * 	11.6 (Read)
+ * 	11.7.1 (Read)
+* 	[ ] Add new /sectionreport endpoint that returns a filtered list of sections. Sections may be filtered in several manners: “mysections” (final name pending) returns sections that the user instructs/is enrolled in. Reports can also be filtered by term. In any case, the total number of sections retrieved may be optionally limited to reduce server/client load; an offset may be given to retrieve the next set of results.
+ * 	11.7.2 (Read)
+*	[ ] Add new /sectionschedule end point that returns an array of days that that the course will be held given a section id.
+ * 	15 (Write)
+*	[ ] Add new endpoint that takes in a .csv file containing a section roster to batch import student enrollment information and registers students for the section indicated in the call.
+
+## M8
+
+Requirements that need UI
+
+At this point, tasks are being left in a general manner to allow for flexibility in how the design and implementation approach will proceed. More details to these tasks may be added during the two preceding milestones.
+
+ * 	5.1 (Read)
+*	[ ] Design
+*	[ ] Implementation
+ * 	5.1.3 (Read)
+*	[ ] Design
+*	[ ] Implementation
+ * 	5.2 (Read)	
+*	[ ] Design
+*	[ ] Implementation
+ * 	5.2.4 (Read)
+*	[ ] Design
+*	[ ] Implementation
+ * 	11.6 (Read)
+*	[ ] Design
+*	[ ] Implementation
+ * 	11.7.1 (Read)
+*	[ ] Design
+*	[ ] Implementation
+ * 	11.7.2 (Read)
+*	[ ] Design
+*	[ ] Implementation
+ * 	15 (Write)
+*	[ ] Design
+*	[ ] Implementation
