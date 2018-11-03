@@ -102,9 +102,9 @@ Implement DB Functions (with unit tests where appropriate)
 * 	[ ] getStudent(schoolIssuedID)
 * 	[ ] assignMidtermGrade(student, midtermGradeAwarded)
 * 	[ ] assignFinalGrade(student, midtermGradeAwarded)
-* 	[ ] getSectionID(term, courseNumber, sectionNumber)
-* 	[ ] getSectionID(term, CRN)
-* 	[ ] getSection(sectionID)
+* 	[ ] getSectionID(term, courseNumber, sectionNumber) - Middleton
+* 	[ ] getSectionID(term, CRN) - Middleton
+* 	[ ] getSection(sectionID) - Middleton
 
 ## M7
 
