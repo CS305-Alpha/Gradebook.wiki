@@ -16,23 +16,23 @@ Update Access Controls on Tables
 
 Access for each table should be only through functions, though GB_DBAdmin and superusers can directly access and modify the tables. Ultimately, the tables would be owned by the gradebook role, though for development they will likely be set to be owned by the alpha role.
 
-* 	[ ] Course
-* 	[ ] Season
-* 	[ ] Term
-* 	[ ] SignificantDate
-* 	[ ] Instructor
-* 	[ ] Section
-* 	[ ] Grade
-* 	[ ] Section_GradeTier
-* 	[ ] Student
-* 	[ ] Major
-* 	[ ] Student_Major
-* 	[ ] Enrollee
-* 	[ ] AttendanceStatus
-* 	[ ] AttendanceRecord
-* 	[ ] Section_AssessmentComponent
-* 	[ ] Section_AssessmentItem
-* 	[ ] Enrollee_AssessmentItem
+* 	[ ] Course - **Figueroa**
+* 	[ ] Season - **Figueroa**
+* 	[ ] Term - **Figueroa**
+* 	[ ] SignificantDate - **Figueroa**
+* 	[ ] Instructor - **Figueroa**
+* 	[ ] Section - **Figueroa**
+* 	[ ] Grade - **Figueroa**
+* 	[ ] Section_GradeTier - **Figueroa**
+* 	[ ] Student - **Figueroa**
+* 	[ ] Major - **Figueroa**
+* 	[ ] Student_Major - **Figueroa**
+* 	[ ] Enrollee - **Figueroa**
+* 	[ ] AttendanceStatus - **Figueroa**
+* 	[ ] AttendanceRecord - **Figueroa**
+* 	[ ] Section_AssessmentComponent - **Figueroa**
+* 	[ ] Section_AssessmentItem - **Figueroa**
+* 	[ ] Enrollee_AssessmentItem - **Figueroa**
 
 Update Access Controls on Existing DB Functions
 
