@@ -12,7 +12,7 @@ For development purposes, role names will have an alpha_ prefix. This prefix sho
 * 	[ ] alpha_GB_Admissions - Middleton
 * 	[ ] alpha_GB_DBAdmin - Middleton
 
-Update Access Controls on Tables
+Update Access Controls on Tables - Finished (see branch `add-table-restrictions`). Waiting on updating on [PR #5](https://github.com/CS305-Alpha/Gradebook/pull/5) to be merged
 
 Access for each table should be only through functions, though GB_DBAdmin and superusers can directly access and modify the tables. Ultimately, the tables would be owned by the gradebook role, though for development they will likely be set to be owned by the alpha role.
 
