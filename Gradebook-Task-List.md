@@ -5,12 +5,12 @@ Team members shall place their name next to a task item that they are claiming. 
 ## M6
 Add group roles to Gradebook
 For development purposes, role names will have an alpha_ prefix. This prefix should be removed before release. These roles should be assigned to users when they are created (for example, inside the function addStudent().
-* 	[ ] alpha_GB_Student - Middleton
-* 	[ ] alpha_GB_Instructor - Middleton
-* 	[ ] alpha_GB_Registrar - Middleton
-* 	[ ] alpha_GB_RegistrarAdmin - Middleton
-* 	[ ] alpha_GB_Admissions - Middleton
-* 	[ ] alpha_GB_DBAdmin - Middleton
+* 	[x ] alpha_GB_Student - **Middleton**
+* 	[x ] alpha_GB_Instructor - **Middleton**
+* 	[x ] alpha_GB_Registrar - **Middleton**
+* 	[x ] alpha_GB_RegistrarAdmin - **Middleton**
+* 	[x ] alpha_GB_Admissions - **Middleton**
+* 	[x ] alpha_GB_DBAdmin - **Middleton**
 
 Update Access Controls on Tables - Finished (see branch `add-table-restrictions`). Waiting on updating on [PR #5](https://github.com/CS305-Alpha/Gradebook/pull/5) to be merged
 
@@ -54,9 +54,9 @@ addInstructorMgmt.sql: All Gradebook users except for Students (they can access 
 
 addSeasonMgmt.sql: Anyone
 
-* 	[ ] getSeason(seasonIdentification VARCHAR(20))
-* 	[ ] getSeason(seasonOrder NUMERIC(1,0))
-* 	[ ] getSeasonOrder(seasonIdentification VARCHAR(20))
+* 	[ ] getSeason(seasonIdentification VARCHAR(20)) - **Middleton**
+* 	[ ] getSeason(seasonOrder NUMERIC(1,0)) - **Middleton**
+* 	[ ] getSeasonOrder(seasonIdentification VARCHAR(20)) - **Middleton**
 
 addSectionMgmt.sql: Anyone
 
@@ -97,14 +97,14 @@ Implement DB Functions (with unit tests where appropriate)
 * 	[ ] searchStudent(fname, mName, lName)
 * 	[ ] getStudentID(schoolIssuedID)
 * 	[ ] getMyStudentID()
-* 	[ ] getStudentIDbyIssuedID(ID)
-* 	[ ] getStudentIDbyEmail(email)
-* 	[ ] getStudent(schoolIssuedID)
+* 	[ ] getStudentIDbyIssuedID(ID) - **Middleton**
+* 	[ ] getStudentIDbyEmail(email) - **Middleton**
+* 	[ ] getStudent(schoolIssuedID) - **Middleton**
 * 	[ ] assignMidtermGrade(student, midtermGradeAwarded)
 * 	[ ] assignFinalGrade(student, midtermGradeAwarded)
-* 	[ ] getSectionID(term, courseNumber, sectionNumber) - Middleton
-* 	[ ] getSectionID(term, CRN) - Middleton
-* 	[ ] getSection(sectionID) - Middleton
+* 	[ ] getSectionID(term, courseNumber, sectionNumber) - **Middleton**
+* 	[ ] getSectionID(term, CRN) - **Middleton**
+* 	[ ] getSection(sectionID) - **Middleton**
 
 ## M7
 
