@@ -37,20 +37,20 @@ Access for each table should be only through functions, though GB_DBAdmin and su
 Update Access Controls on Existing DB Functions
 
 addAttendanceMgmt.sql:
-* 	[ ] getScheduleDates(startDate DATE, endDate DATE, schedule VARCHAR(7)) Anyone
-* 	[ ] getAttendance(sectionID INT) GB_Instructor, GB_Registrar, GB_DBAdmin
-* 	[ ] getAttendance(year NUMERIC(4,0), seasonIdentification VARCHAR(20), course VARCHAR(8), sectionNumber VARCHAR(3) GB_Instructor, GB_Registrar, GB_DBAdmin
+* 	[ ] getScheduleDates(startDate DATE, endDate DATE, schedule VARCHAR(7)) Anyone - **DaSilva**
+* 	[ ] getAttendance(sectionID INT) GB_Instructor, GB_Registrar, GB_DBAdmin - **DaSilva**
+* 	[ ] getAttendance(year NUMERIC(4,0), seasonIdentification VARCHAR(20), course VARCHAR(8), sectionNumber VARCHAR(3) GB_Instructor, GB_Registrar, GB_DBAdmin - **DaSilva**
 
 addInstructorMgmt.sql: All Gradebook users except for Students (they can access similar information through section information)
 
-* 	[ ] getInstructors()
-* 	[ ] getInstructor(Email Gradebook.Instructor.Email%TYPE)
-* 	[ ] getInstructor(instructorID INT)
-* 	[ ] getInstructorYears(instructorID INT)
-* 	[ ] getInstructorSeasons(instructorID INT, year NUMERIC(4,0))
-* 	[ ] getInstructorCourses(instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0))
-* 	[ ] getInstructorSections(instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0))
-* 	[ ] getInstructorSections(instructorID INT, instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0), courseNumber VARCHAR(8))
+* 	[ ] getInstructors() - DaSilva
+* 	[ ] getInstructor(Email Gradebook.Instructor.Email%TYPE) - **DaSilva**
+* 	[ ] getInstructor(instructorID INT) - **DaSilva**
+* 	[ ] getInstructorYears(instructorID INT) - **DaSilva**
+* 	[ ] getInstructorSeasons(instructorID INT, year NUMERIC(4,0)) - **DaSilva** 
+* 	[ ] getInstructorCourses(instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0)) - **DaSilva**
+* 	[ ] getInstructorSections(instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0)) - **DaSilva**
+* 	[ ] getInstructorSections(instructorID INT, instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0), courseNumber VARCHAR(8)) - **DaSilva**
 
 addSeasonMgmt.sql: Anyone
 
