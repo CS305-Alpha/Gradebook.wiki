@@ -106,6 +106,10 @@ Implement DB Functions (with unit tests where appropriate)
 * 	[ ] getSectionID(term, CRN) - **Middleton**
 * 	[ ] getSection(sectionID) - **Middleton**
 
+---
+#### Functions added during M6 implementation (helper functions, an so forth):
+*	[ ] getInstructorName(instructorID) - **Middleton**
+
 ## M7
 
 Requirements that need Middleware
