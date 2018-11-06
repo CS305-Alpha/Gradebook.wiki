@@ -5,12 +5,12 @@ Team members shall place their name next to a task item that they are claiming. 
 ## M6
 Add group roles to Gradebook
 For development purposes, role names will have an alpha_ prefix. This prefix should be removed before release. These roles should be assigned to users when they are created (for example, inside the function addStudent().
-* 	[x ] alpha_GB_Student - **Middleton**
-* 	[x ] alpha_GB_Instructor - **Middleton**
-* 	[x ] alpha_GB_Registrar - **Middleton**
-* 	[x ] alpha_GB_RegistrarAdmin - **Middleton**
-* 	[x ] alpha_GB_Admissions - **Middleton**
-* 	[x ] alpha_GB_DBAdmin - **Middleton**
+* 	[x] alpha_GB_Student - **Middleton**
+* 	[x] alpha_GB_Instructor - **Middleton**
+* 	[x] alpha_GB_Registrar - **Middleton**
+* 	[x] alpha_GB_RegistrarAdmin - **Middleton**
+* 	[x] alpha_GB_Admissions - **Middleton**
+* 	[x] alpha_GB_DBAdmin - **Middleton**
 
 Update Access Controls on Tables - Finished (see branch `add-table-restrictions`). Waiting on updating on [PR #5](https://github.com/CS305-Alpha/Gradebook/pull/5) to be merged
 
