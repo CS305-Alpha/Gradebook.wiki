@@ -43,7 +43,7 @@ addAttendanceMgmt.sql:
 
 addInstructorMgmt.sql: All Gradebook users except for Students (they can access similar information through section information)
 
-* 	[ ] getInstructors() - DaSilva
+* 	[ ] getInstructors() - **DaSilva**
 * 	[ ] getInstructor(Email Gradebook.Instructor.Email%TYPE) - **DaSilva**
 * 	[ ] getInstructor(instructorID INT) - **DaSilva**
 * 	[ ] getInstructorYears(instructorID INT) - **DaSilva**
