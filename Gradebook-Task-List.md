@@ -83,9 +83,9 @@ Implement DB Functions (with unit tests where appropriate)
 * 	[ ] getTermStudentCount(termID) - **DaSilva**
 * 	[ ] getTermSections(termID) - **DaSilva**
 * 	[ ] getTermSectionsReport(termID) - **DaSilva**
-* 	[ ] addCourse(name, defaultTitle)
-* 	[ ] changeCourseDefaultTitle(courseName)
-* 	[ ] searchCourseTitle(title)
+* 	[ ] addCourse(name, defaultTitle) - **DaSilva**
+* 	[ ] changeCourseDefaultTitle(courseName) - **DaSilva**
+* 	[ ] searchCourseTitle(title) - **DaSilva**
 * 	[ ] searchSectionTitles(termID, title)
 * 	[ ] getCourseDefaultTitle(courseNumber)
 * 	[ ] updateCourseName(number, title)
