@@ -94,14 +94,14 @@ Implement DB Functions (with unit tests where appropriate)
 * 	[ ] addStudent(fName, mName, lName, schoolIssuedID, email, year)
 * 	[ ] assignMajor(student, major)
 * 	[ ] revokeMajor(student, major)
-* 	[ ] searchStudent(fname, mName, lName)
-* 	[ ] getStudentID(schoolIssuedID)
-* 	[ ] getMyStudentID()
+* 	[ ] searchStudent(fname, mName, lName) - **Middleton**
+* 	[x] ~getStudentID(schoolIssuedID)~ _duplicate_
+* 	[ ] getMyStudentID() - **Middleton**
 * 	[ ] getStudentIDbyIssuedID(ID) - **Middleton**
 * 	[ ] getStudentIDbyEmail(email) - **Middleton**
 * 	[ ] getStudent(schoolIssuedID) - **Middleton**
-* 	[ ] assignMidtermGrade(student, midtermGradeAwarded)
-* 	[ ] assignFinalGrade(student, midtermGradeAwarded)
+* 	[ ] assignMidtermGrade(student, midtermGradeAwarded) - **Middleton**
+* 	[ ] assignFinalGrade(student, midtermGradeAwarded) - **Middleton**
 * 	[ ] getSectionID(term, courseNumber, sectionNumber) - **Middleton**
 * 	[ ] getSectionID(term, CRN) - **Middleton**
 * 	[ ] getSection(sectionID) - **Middleton**
