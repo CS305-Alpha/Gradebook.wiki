@@ -16,41 +16,41 @@ Update Access Controls on Tables - Finished (see branch `add-table-restrictions`
 
 Access for each table should be only through functions, though GB_DBAdmin and superusers can directly access and modify the tables. Ultimately, the tables would be owned by the gradebook role, though for development they will likely be set to be owned by the alpha role.
 
-* 	[ ] Course - **Figueroa**
-* 	[ ] Season - **Figueroa**
-* 	[ ] Term - **Figueroa**
-* 	[ ] SignificantDate - **Figueroa**
-* 	[ ] Instructor - **Figueroa**
-* 	[ ] Section - **Figueroa**
-* 	[ ] Grade - **Figueroa**
-* 	[ ] Section_GradeTier - **Figueroa**
-* 	[ ] Student - **Figueroa**
-* 	[ ] Major - **Figueroa**
-* 	[ ] Student_Major - **Figueroa**
-* 	[ ] Enrollee - **Figueroa**
-* 	[ ] AttendanceStatus - **Figueroa**
-* 	[ ] AttendanceRecord - **Figueroa**
-* 	[ ] Section_AssessmentComponent - **Figueroa**
-* 	[ ] Section_AssessmentItem - **Figueroa**
-* 	[ ] Enrollee_AssessmentItem - **Figueroa**
+* 	[x] Course - **Figueroa**
+* 	[x] Season - **Figueroa**
+* 	[x] Term - **Figueroa**
+* 	[x] SignificantDate - **Figueroa**
+* 	[x] Instructor - **Figueroa**
+* 	[x] Section - **Figueroa**
+* 	[x] Grade - **Figueroa**
+* 	[x] Section_GradeTier - **Figueroa**
+* 	[x] Student - **Figueroa**
+* 	[x] Major - **Figueroa**
+* 	[x] Student_Major - **Figueroa**
+* 	[x] Enrollee - **Figueroa**
+* 	[x] AttendanceStatus - **Figueroa**
+* 	[x] AttendanceRecord - **Figueroa**
+* 	[x] Section_AssessmentComponent - **Figueroa**
+* 	[x] Section_AssessmentItem - **Figueroa**
+* 	[x] Enrollee_AssessmentItem - **Figueroa**
 
 Update Access Controls on Existing DB Functions
 
 addAttendanceMgmt.sql:
-* 	[ ] getScheduleDates(startDate DATE, endDate DATE, schedule VARCHAR(7)) Anyone - **DaSilva**
-* 	[ ] getAttendance(sectionID INT) GB_Instructor, GB_Registrar, GB_DBAdmin - **DaSilva**
-* 	[ ] getAttendance(year NUMERIC(4,0), seasonIdentification VARCHAR(20), course VARCHAR(8), sectionNumber VARCHAR(3) GB_Instructor, GB_Registrar, GB_DBAdmin - **DaSilva**
+* 	[x] getScheduleDates(startDate DATE, endDate DATE, schedule VARCHAR(7)) Anyone - **DaSilva**
+* 	[x] getAttendance(sectionID INT) GB_Instructor, GB_Registrar, GB_DBAdmin - **DaSilva**
+* 	[x] getAttendance(year NUMERIC(4,0), seasonIdentification VARCHAR(20), course VARCHAR(8), sectionNumber VARCHAR(3) GB_Instructor, GB_Registrar, GB_DBAdmin - **DaSilva**
 
 addInstructorMgmt.sql: All Gradebook users except for Students (they can access similar information through section information)
 
-* 	[ ] getInstructors() - **DaSilva**
-* 	[ ] getInstructor(Email Gradebook.Instructor.Email%TYPE) - **DaSilva**
-* 	[ ] getInstructor(instructorID INT) - **DaSilva**
-* 	[ ] getInstructorYears(instructorID INT) - **DaSilva**
-* 	[ ] getInstructorSeasons(instructorID INT, year NUMERIC(4,0)) - **DaSilva** 
-* 	[ ] getInstructorCourses(instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0)) - **DaSilva**
-* 	[ ] getInstructorSections(instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0)) - **DaSilva**
-* 	[ ] getInstructorSections(instructorID INT, instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0), courseNumber VARCHAR(8)) - **DaSilva**
+* 	[x] getInstructors() - **DaSilva**
+* 	[x] getInstructor(Email Gradebook.Instructor.Email%TYPE) - **DaSilva**
+* 	[x] getInstructor(instructorID INT) - **DaSilva**
+* 	[x] getInstructorYears(instructorID INT) - **DaSilva**
+* 	[x] getInstructorSeasons(instructorID INT, year NUMERIC(4,0)) - **DaSilva** 
+* 	[x] getInstructorCourses(instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0)) - **DaSilva**
+* 	[x] getInstructorSections(instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0)) - **DaSilva**
+* 	[x] getInstructorSections(instructorID INT, instructorID INT, year NUMERIC(4,0), seasonOrder NUMERIC(1,0), courseNumber VARCHAR(8)) - **DaSilva**
 
 addSeasonMgmt.sql: Anyone
 
