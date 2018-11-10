@@ -91,7 +91,7 @@ Implement DB Functions (with unit tests where appropriate)
 * 	[ ] updateCourseName(number, title)
 * 	[ ] showCoursesByYear(year)
 * 	[ ] showCoursesByTerm(term)
-* 	[ ] addStudent(fName, mName, lName, schoolIssuedID, email, year)
+* 	[ ] addStudent(fName, mName, lName, schoolIssuedID, email, year) - **Figueroa**
 * 	[ ] assignMajor(student, major)
 * 	[ ] revokeMajor(student, major)
 * 	[ ] searchStudent(fname, mName, lName) - **Middleton**
