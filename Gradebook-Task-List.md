@@ -117,6 +117,10 @@ Implement DB Functions (with unit tests where appropriate)
 *	[ ] `SchoolIssuedID` should be unique among Student and Instructors
 *	[ ] `SchoolIssuedID` should not contain characters that are not allowed in SQL identifiers
 
+#### Other Nice-to-haves
+
+*	[ ] Script to drop all functions
+
 ## M7
 
 Requirements that need Middleware
