@@ -67,12 +67,12 @@ addSectionMgmt.sql: Anyone
 
 Implement DB Functions (with unit tests where appropriate)
 
-* 	[ ] getStudentYears(studentID) - **Figueroa**
-* 	[ ] getYearsAsStudent() - **Figueroa**
-* 	[ ] getStudentSeasons(studentID, year) - **Figueroa**
-* 	[ ] getSeasonsAsStudent(year) - **Figueroa**
-* 	[ ] listSeasons()
-* 	[ ] addSignificantDate(term, date, name, closureStatus, reason)
+* 	[x] getStudentYears(studentID) - **Figueroa**
+* 	[x] getYearsAsStudent() - **Figueroa**
+* 	[x] getStudentSeasons(studentID, year) - **Figueroa**
+* 	[x] getSeasonsAsStudent(year) - **Figueroa**
+* 	[ ] listSeasons() - **Figueroa**
+* 	[ ] addSignificantDate(term, date, name, closureStatus, reason) - **Figueroa**
 * 	[ ] getTermID(year, season) - **DaSilva**
 * 	[ ] getTermStart(termID) - **DaSilva**
 * 	[ ] getTermEnd(termID) - **DaSilva**
@@ -91,9 +91,9 @@ Implement DB Functions (with unit tests where appropriate)
 * 	[ ] updateCourseName(number, title) - **Middleton**
 * 	[ ] showCoursesByYear(year) - **Middleton**
 * 	[ ] showCoursesByTerm(term) - **Middleton**
-* 	[ ] addStudent(fName, mName, lName, schoolIssuedID, email, year) - **Figueroa**
-* 	[ ] assignMajor(student, major) - **Figueroa**
-* 	[ ] revokeMajor(student, major) - **Figueroa**
+* 	[x] addStudent(fName, mName, lName, schoolIssuedID, email, year) - **Figueroa**
+* 	[x] assignMajor(student, major) - **Figueroa**
+* 	[x] revokeMajor(student, major) - **Figueroa**
 * 	[ ] searchStudent(fname, mName, lName) - **Middleton**
 * 	[x] ~getStudentID(schoolIssuedID)~ _duplicate_
 * 	[ ] getMyStudentID() - **Middleton**
