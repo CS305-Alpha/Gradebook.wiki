@@ -110,6 +110,13 @@ Implement DB Functions (with unit tests where appropriate)
 #### Functions added during M6 implementation (helper functions, and so forth):
 *	[ ] getInstructorName(instructorID) - **Middleton**
 
+#### Necessary constraints not currently in schema - May need to implement in a later milestone due to time constraints
+
+*	[ ] Major.Name should be unique case-insensitively
+*	[ ] Any uniqueness check on `SchoolIssuedID` should be case-insensitive
+*	[ ] `SchoolIssuedID` should be unique among Student and Instructors
+*	[ ] `SchoolIssuedID` should not contain characters that are not allowed in SQL identifiers
+
 ## M7
 
 Requirements that need Middleware
