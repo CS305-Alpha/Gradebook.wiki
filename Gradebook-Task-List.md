@@ -114,6 +114,7 @@ Implement DB Functions (with unit tests where appropriate)
 
 *	[ ] Major.Name should be unique case-insensitively
 *	[ ] Any uniqueness check on `SchoolIssuedID` should be case-insensitive
+*	[ ] Any uniqueness check on `Section.CRN` should be case-insensitive
 *	[ ] `SchoolIssuedID` should be unique among Student and Instructors
 *	[ ] `SchoolIssuedID` should not contain characters that are not allowed in SQL identifiers
 
