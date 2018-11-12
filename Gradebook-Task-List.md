@@ -86,11 +86,11 @@ Implement DB Functions (with unit tests where appropriate)
 * 	[ ] addCourse(name, defaultTitle) - **DaSilva**
 * 	[ ] changeCourseDefaultTitle(courseName) - **DaSilva**
 * 	[ ] searchCourseTitle(title) - **DaSilva**
-* 	[ ] searchSectionTitles(termID, title)
-* 	[ ] getCourseDefaultTitle(courseNumber)
-* 	[ ] updateCourseName(number, title)
-* 	[ ] showCoursesByYear(year)
-* 	[ ] showCoursesByTerm(term)
+* 	[ ] searchSectionTitles(termID, title) - **Middleton**
+* 	[ ] getCourseDefaultTitle(courseNumber) - **Middleton**
+* 	[ ] updateCourseName(number, title) - **Middleton**
+* 	[ ] showCoursesByYear(year) - **Middleton**
+* 	[ ] showCoursesByTerm(term) - **Middleton**
 * 	[ ] addStudent(fName, mName, lName, schoolIssuedID, email, year) - **Figueroa**
 * 	[ ] assignMajor(student, major) - **Figueroa**
 * 	[ ] revokeMajor(student, major) - **Figueroa**
@@ -108,7 +108,7 @@ Implement DB Functions (with unit tests where appropriate)
 
 ---
 #### Functions added during M6 implementation (helper functions, and so forth):
-*	[ ] getInstructorName(instructorID) - **Middleton**
+*	[x] getInstructorName(instructorID) - **Middleton**
 
 #### Necessary constraints not currently in schema - May need to implement in a later milestone due to time constraints
 
