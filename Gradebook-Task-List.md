@@ -92,8 +92,8 @@ Implement DB Functions (with unit tests where appropriate)
 * 	[ ] showCoursesByYear(year)
 * 	[ ] showCoursesByTerm(term)
 * 	[ ] addStudent(fName, mName, lName, schoolIssuedID, email, year) - **Figueroa**
-* 	[ ] assignMajor(student, major)
-* 	[ ] revokeMajor(student, major)
+* 	[ ] assignMajor(student, major) - **Figueroa**
+* 	[ ] revokeMajor(student, major) - **Figueroa**
 * 	[ ] searchStudent(fname, mName, lName) - **Middleton**
 * 	[x] ~getStudentID(schoolIssuedID)~ _duplicate_
 * 	[ ] getMyStudentID() - **Middleton**
