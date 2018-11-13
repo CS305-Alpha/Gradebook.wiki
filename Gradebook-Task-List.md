@@ -109,6 +109,8 @@ Implement DB Functions (with unit tests where appropriate)
 ---
 #### Functions added during M6 implementation (helper functions, and so forth):
 *	[x] getInstructorName(instructorID) - **Middleton**
+*	[ ] isValidSQLID(VARCHAR) - **Figueroa**
+*	[ ] isUniqueSchoolID(VARCHAR(50)) - **Figueroa**
 
 #### Necessary constraints not currently in schema - May need to implement in a later milestone due to time constraints
 
