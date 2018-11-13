@@ -109,16 +109,16 @@ Implement DB Functions (with unit tests where appropriate)
 ---
 #### Functions added during M6 implementation (helper functions, and so forth):
 *	[x] getInstructorName(instructorID) - **Middleton**
-*	[ ] isValidSQLID(VARCHAR) - **Figueroa**
-*	[ ] isUniqueSchoolID(VARCHAR(50)) - **Figueroa**
+*	[x] isValidSQLID(VARCHAR) - **Figueroa**
+*	[x] checkUniqueSchoolID(VARCHAR(50)) - **Figueroa**
 
 #### Necessary constraints not currently in schema - May need to implement in a later milestone due to time constraints
 
 *	[ ] Major.Name should be unique case-insensitively
-*	[ ] Any uniqueness check on `SchoolIssuedID` should be case-insensitive
+*	[x] Any uniqueness check on `SchoolIssuedID` should be case-insensitive
 *	[ ] Any uniqueness check on `Section.CRN` should be case-insensitive
-*	[ ] `SchoolIssuedID` should be unique among Student and Instructors
-*	[ ] `SchoolIssuedID` should not contain characters that are not allowed in SQL identifiers
+*	[x] `SchoolIssuedID` should be unique among Student and Instructors
+*	[x] `SchoolIssuedID` should not contain characters that are not allowed in SQL identifiers
 
 #### Other Nice-to-haves - May need to implement in a later milestone due to time constraints
 
