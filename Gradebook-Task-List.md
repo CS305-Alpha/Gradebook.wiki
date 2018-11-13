@@ -60,10 +60,10 @@ addSeasonMgmt.sql: Anyone
 
 addSectionMgmt.sql: Anyone
 
-* 	[ ] getSectionID(year NUMERIC(4,0), seasonIdentification VARCHAR(20), course VARCHAR(8), sectionNumber VARCHAR(3)) - **Middleton**
-* 	[ ] getSectionID(year NUMERIC(4,0), seasonOrder NUMERIC(1,0), course VARCHAR(8), sectionNumber VARCHAR(3)) - **Middleton**
-* 	[ ] getSection(year NUMERIC(4,0), seasonIdentification VARCHAR(20), course VARCHAR(8), sectionNumber VARCHAR(3)) - **Middleton**
-* 	[ ] getSection(year NUMERIC(4,0), seasonOrder NUMERIC(1,0), course VARCHAR(8), sectionNumber VARCHAR(3)) - **Middleton**
+* 	[x] getSectionID(year NUMERIC(4,0), seasonIdentification VARCHAR(20), course VARCHAR(8), sectionNumber VARCHAR(3)) - **Middleton**
+* 	[x] getSectionID(year NUMERIC(4,0), seasonOrder NUMERIC(1,0), course VARCHAR(8), sectionNumber VARCHAR(3)) - **Middleton**
+* 	[x] getSection(year NUMERIC(4,0), seasonIdentification VARCHAR(20), course VARCHAR(8), sectionNumber VARCHAR(3)) - **Middleton**
+* 	[x] getSection(year NUMERIC(4,0), seasonOrder NUMERIC(1,0), course VARCHAR(8), sectionNumber VARCHAR(3)) - **Middleton**
 
 Implement DB Functions (with unit tests where appropriate)
 
@@ -102,9 +102,9 @@ Implement DB Functions (with unit tests where appropriate)
 * 	[ ] getStudent(schoolIssuedID) - **Middleton**
 * 	[ ] assignMidtermGrade(student, midtermGradeAwarded) - **Middleton**
 * 	[ ] assignFinalGrade(student, midtermGradeAwarded) - **Middleton**
-* 	[ ] getSectionID(term, courseNumber, sectionNumber) - **Middleton**
-* 	[ ] getSectionID(term, CRN) - **Middleton**
-* 	[ ] getSection(sectionID) - **Middleton**
+* 	[x] getSectionID(term, courseNumber, sectionNumber) - **Middleton**
+* 	[x] getSectionID(term, CRN) - **Middleton**
+* 	[x] getSection(sectionID) - **Middleton**
 
 ---
 #### Functions added during M6 implementation (helper functions, and so forth):
