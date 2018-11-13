@@ -80,7 +80,7 @@ Implement DB Functions (with unit tests where appropriate)
 * 	[ ] getTermCourseCount(termID) - **DaSilva**
 * 	[ ] getTermSectionCount(termID) - **DaSilva**
 * 	[ ] getTermInstructorCount(termID) - **DaSilva**
-* 	[ ] getTermStudentCount(termID) - **DaSilva**
+* 	[ ] getTermStudentCount(termID) - **Middleton**
 * 	[ ] getTermSections(termID) - **Middleton**
 * 	[ ] getTermSectionsReport(termID) - **Figueroa**
 * 	[ ] addCourse(name, defaultTitle) - **DaSilva**
