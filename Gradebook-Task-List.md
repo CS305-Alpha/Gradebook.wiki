@@ -54,9 +54,9 @@ addInstructorMgmt.sql: All Gradebook users except for Students (they can access 
 
 addSeasonMgmt.sql: Anyone
 
-* 	[ ] getSeason(seasonIdentification VARCHAR(20)) - **Middleton**
-* 	[ ] getSeason(seasonOrder NUMERIC(1,0)) - **Middleton**
-* 	[ ] getSeasonOrder(seasonIdentification VARCHAR(20)) - **Middleton**
+* 	[x] getSeason(seasonIdentification VARCHAR(20)) - **Middleton**
+* 	[x] getSeason(seasonOrder NUMERIC(1,0)) - **Middleton**
+* 	[x] getSeasonOrder(seasonIdentification VARCHAR(20)) - **Middleton**
 
 addSectionMgmt.sql: Anyone
 
@@ -80,28 +80,28 @@ Implement DB Functions (with unit tests where appropriate)
 * 	[ ] getTermCourseCount(termID) - **DaSilva**
 * 	[ ] getTermSectionCount(termID) - **DaSilva**
 * 	[ ] getTermInstructorCount(termID) - **DaSilva**
-* 	[ ] getTermStudentCount(termID) - **Middleton**
-* 	[ ] getTermSections(termID) - **Middleton**
+* 	[x] getTermStudentCount(termID) - **Middleton**
+* 	[x] getTermSections(termID) - **Middleton**
 * 	[ ] getTermSectionsReport(termID) - **Figueroa**
 * 	[ ] addCourse(name, defaultTitle) - **DaSilva**
 * 	[ ] changeCourseDefaultTitle(courseName) - **DaSilva**
 * 	[ ] searchCourseTitle(title) - **DaSilva**
-* 	[ ] searchSectionTitles(termID, title) - **Middleton**
-* 	[ ] getCourseDefaultTitle(courseNumber) - **Middleton**
-* 	[ ] updateCourseName(number, title) - **Middleton**
-* 	[ ] showCoursesByYear(year) - **Middleton**
-* 	[ ] showCoursesByTerm(term) - **Middleton**
+* 	[x] searchSectionTitles(termID, title) - **Middleton**
+* 	[x] getCourseDefaultTitle(courseNumber) - **Middleton**
+* 	[x] updateCourseName(number, title) - **Middleton**
+* 	[x] showCoursesByYear(year) - **Middleton**
+* 	[x] showCoursesByTerm(term) - **Middleton**
 * 	[x] addStudent(fName, mName, lName, schoolIssuedID, email, year) - **Figueroa**
 * 	[x] assignMajor(student, major) - **Figueroa**
 * 	[x] revokeMajor(student, major) - **Figueroa**
-* 	[ ] searchStudent(fname, mName, lName) - **Middleton**
+* 	[x] searchStudent(fname, mName, lName) - **Middleton**
 * 	[x] ~getStudentID(schoolIssuedID)~ _duplicate_
-* 	[ ] getMyStudentID() - **Middleton**
-* 	[ ] getStudentIDbyIssuedID(ID) - **Middleton**
-* 	[ ] getStudentIDbyEmail(email) - **Middleton**
-* 	[ ] getStudent(schoolIssuedID) - **Middleton**
-* 	[ ] assignMidtermGrade(student, midtermGradeAwarded) - **Middleton**
-* 	[ ] assignFinalGrade(student, midtermGradeAwarded) - **Middleton**
+* 	[x] getMyStudentID() - **Middleton**
+* 	[x] getStudentIDbyIssuedID(ID) - **Middleton**
+* 	[x] getStudentIDbyEmail(email) - **Middleton**
+* 	[x] getStudent(schoolIssuedID) - **Middleton**
+* 	[x] assignMidtermGrade(student, midtermGradeAwarded) - **Middleton**
+* 	[x] assignFinalGrade(student, midtermGradeAwarded) - **Middleton**
 * 	[x] getSectionID(term, courseNumber, sectionNumber) - **Middleton**
 * 	[x] getSectionID(term, CRN) - **Middleton**
 * 	[x] getSection(sectionID) - **Middleton**
