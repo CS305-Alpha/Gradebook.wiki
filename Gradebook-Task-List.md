@@ -127,6 +127,7 @@ Implement DB Functions (with unit tests where appropriate)
 ## M7
 
 Requirements that need Middleware
+* 	3 Authentication
  * 	5.1 (Read)
 * 	[ ] Expand existing /years endpoint to also return student years when called by a student, and all institutional years when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing)
  * 	5.2 (Read)
