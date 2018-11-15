@@ -71,21 +71,21 @@ Implement DB Functions (with unit tests where appropriate)
 * 	[x] getYearsAsStudent() - **Figueroa**
 * 	[x] getStudentSeasons(studentID, year) - **Figueroa**
 * 	[x] getSeasonsAsStudent(year) - **Figueroa**
-* 	[ ] listSeasons() - **Figueroa**
-* 	[ ] addSignificantDate(term, date, name, closureStatus, reason) - **Figueroa**
-* 	[ ] getTermID(year, season) - **DaSilva**
-* 	[ ] getTermStart(termID) - **DaSilva**
-* 	[ ] getTermEnd(termID) - **DaSilva**
-* 	[ ] getSignificantDates(termID) - **DaSilva**
-* 	[ ] getTermCourseCount(termID) - **DaSilva**
-* 	[ ] getTermSectionCount(termID) - **DaSilva**
-* 	[ ] getTermInstructorCount(termID) - **DaSilva**
+* 	[x] listSeasons() - **Figueroa**
+* 	[x] addSignificantDate(term, date, name, closureStatus, reason) - **Figueroa**
+* 	[x] getTermID(year, season) - **DaSilva**
+* 	[x] getTermStart(termID) - **DaSilva**
+* 	[x] getTermEnd(termID) - **DaSilva**
+* 	[x] getSignificantDates(termID) - **DaSilva**
+* 	[x] getTermCourseCount(termID) - **DaSilva**
+* 	[x] getTermSectionCount(termID) - **DaSilva**
+* 	[x] getTermInstructorCount(termID) - **DaSilva**
 * 	[x] getTermStudentCount(termID) - **Middleton**
 * 	[x] getTermSections(termID) - **Middleton**
 * 	[ ] getTermSectionsReport(termID) - **Figueroa**
-* 	[ ] addCourse(name, defaultTitle) - **DaSilva**
-* 	[ ] changeCourseDefaultTitle(courseName) - **DaSilva**
-* 	[ ] searchCourseTitle(title) - **DaSilva**
+* 	[x] addCourse(name, defaultTitle) - **DaSilva**
+* 	[x] changeCourseDefaultTitle(courseName) - **DaSilva**
+* 	[x] searchCourseTitle(title) - **DaSilva**
 * 	[x] searchSectionTitles(termID, title) - **Middleton**
 * 	[x] getCourseDefaultTitle(courseNumber) - **Middleton**
 * 	[x] updateCourseName(number, title) - **Middleton**
