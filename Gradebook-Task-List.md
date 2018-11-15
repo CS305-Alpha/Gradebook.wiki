@@ -137,7 +137,7 @@ Requirements that need Middleware
  * 	11.7.1 (Read) - **Figueroa**
 * 	[ ] Add new /sectionreport endpoint that returns a filtered list of sections. Sections may be filtered in several manners: “mysections” (final name pending) returns sections that the user instructs/is enrolled in. Reports can also be filtered by term. In any case, the total number of sections retrieved may be optionally limited to reduce server/client load; an offset may be given to retrieve the next set of results.
  * 	11.7.2 (Read) - **Middleton**
-*	[ ] Add new /sectionschedule end point that returns an array of days that that the course will be held given a section id.
+*	[ ] Add new /sectionschedule end point that returns an array of days that that the section will be held given a section id. Will use `significantDate` information to omit days where classes are not held (holidays, etc.)
  * 	15 (Write) - **DaSilva**
 *	[ ] Add new endpoint that takes in a .csv file containing a section roster to batch import student enrollment information and registers students for the section indicated in the call.
 
