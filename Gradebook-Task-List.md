@@ -128,17 +128,17 @@ Implement DB Functions (with unit tests where appropriate)
 
 Requirements that need Middleware
 * 	3 
-* 	[ ] Authentication
- * 	5.1 (Read)
-* 	[ ] Expand existing /years endpoint to also return student years when called by a student, and all institutional years when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing)
- * 	5.2 (Read)
+* 	[ ] Authentication - **Figueroa**
+ * 	5.1 (Read) - **Middleton**
+* 	[ ] Expand existing /years endpoint to also return student years when called by a student, and all institutional years when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing) 
+ * 	5.2 (Read) - **DaSilva**
 * 	[ ] Expand existing /seasons endpoint to also return student season when called by a student, and all institutional seasons for the given year when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing)
- * 	11.6 (Read)
- * 	11.7.1 (Read)
+ * 	~11.6 (Read)~ - **Write only feature**
+ * 	11.7.1 (Read) - **Figueroa**
 * 	[ ] Add new /sectionreport endpoint that returns a filtered list of sections. Sections may be filtered in several manners: “mysections” (final name pending) returns sections that the user instructs/is enrolled in. Reports can also be filtered by term. In any case, the total number of sections retrieved may be optionally limited to reduce server/client load; an offset may be given to retrieve the next set of results.
- * 	11.7.2 (Read)
+ * 	11.7.2 (Read) - **Middleton**
 *	[ ] Add new /sectionschedule end point that returns an array of days that that the course will be held given a section id.
- * 	15 (Write)
+ * 	15 (Write) - **DaSilva**
 *	[ ] Add new endpoint that takes in a .csv file containing a section roster to batch import student enrollment information and registers students for the section indicated in the call.
 
 ## M8
