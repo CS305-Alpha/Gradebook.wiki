@@ -141,6 +141,19 @@ Requirements that need Middleware
  * 	15 (Write) - **DaSilva**
 *	[ ] Add new endpoint that takes in a .csv file containing a section roster to batch import student enrollment information and registers students for the section indicated in the call.
 
+### DB Functions needed
+
+- getTermSectionsReport - **Middleton**
+- getStudentSections - **Middleton**
+- getInstructorIDByIssuedID - **Figueroa**
+
+### Other changes
+
+- Add 3 functions added to DB during M7 to Gradebook API - **Figueroa**
+- Update `significantDate` schema (conceptual, logical, physical) - **Figueroa**
+- Update logical schema to note new constraints implemented via triggers - **Figueroa**
+- Script to drop all defined functions - **DaSilva**
+
 ## M8
 
 Requirements that need UI
