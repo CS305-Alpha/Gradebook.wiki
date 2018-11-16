@@ -122,7 +122,7 @@ Implement DB Functions (with unit tests where appropriate)
 
 #### Other Nice-to-haves - May need to implement in a later milestone due to time constraints
 
-*	[ ] Script to drop all functions
+*	[ ] Script to drop all functions - **To be implemented in M7**
 
 ## M7
 
@@ -143,16 +143,16 @@ Requirements that need Middleware
 
 ### DB Functions needed
 
-- getTermSectionsReport - **Middleton**
-- getStudentSections - **Middleton**
-- getInstructorIDByIssuedID - **Figueroa**
+- [x] getTermSectionsReport - **Middleton**
+- [ ] getStudentSections - **Middleton**
+- [x] getInstructorIDByIssuedID - **Figueroa**
 
 ### Other changes
 
-- Add 3 functions added to DB during M7 to Gradebook API - **Figueroa**
-- Update `significantDate` schema (conceptual, logical, physical) - **Figueroa**
-- Update logical schema to note new constraints implemented via triggers - **Figueroa**
-- Script to drop all defined functions - **DaSilva**
+- [ ] Add 3 functions added to DB during M7 to Gradebook API - **Figueroa**
+- [ ] Update `significantDate` schema (conceptual, logical, physical) - **Figueroa**
+- [ ] Update logical schema to note new constraints implemented via triggers - **Figueroa**
+- [ ] Script to drop all defined functions - **DaSilva**
 
 ## M8
 
