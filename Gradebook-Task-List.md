@@ -149,7 +149,7 @@ Requirements that need Middleware
 
 ### Other changes
 
-- [ ] Add 3 functions added to DB during M7 to Gradebook API - **Figueroa**
+- [ ] Add 3 functions added to DB during M6 to Gradebook API - **Figueroa**
 - [ ] Update `significantDate` schema (conceptual, logical, physical) - **Figueroa**
 - [ ] Update logical schema to note new constraints implemented via triggers - **Figueroa**
 - [ ] Script to drop all defined functions - **DaSilva**
