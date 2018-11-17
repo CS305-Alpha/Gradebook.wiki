@@ -36,7 +36,7 @@ Requirements that need Middleware
 ### DB Functions needed
 
 - [x] getTermSectionsReport - **Middleton**
-- [ ] getStudentSections - **Middleton**
+- [x] getStudentSections - **Middleton**
 - [x] getInstructorIDByIssuedID - **Figueroa**
 
 ### Other changes
