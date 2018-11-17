@@ -34,6 +34,7 @@ Requirements that need Middleware
 - [x] getTermSectionsReport - **Middleton**
 - [x] getStudentSections - **Middleton**
 - [x] getInstructorIDByIssuedID - **Figueroa**
+- [ ] getScheduleDates(sectionID)  _(new signature)_ - **Middleton**
 
 ### Other changes
 
