@@ -12,10 +12,6 @@ _Completed Milestones can be found at the bottom of this page._
 *	[x] `SchoolIssuedID` should be unique among Student and Instructors
 *	[x] `SchoolIssuedID` should not contain characters that are not allowed in SQL identifiers
 
-#### Other Nice-to-haves - May need to implement in a later milestone due to time constraints
-
-*	[ ] Script to drop all functions - **To be implemented in M7**
-
 ## M7
 
 Requirements that need Middleware
