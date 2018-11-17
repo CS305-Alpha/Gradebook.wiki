@@ -2,6 +2,83 @@
 
 Team members shall place their name next to a task item that they are claiming. Members should only claim items that can reasonable expect to do within an appropriate time frame. Once an item is completed, a corresponding change should be pushed to the repo. Once several related changes are completed, a pull request should be opened to merge the changed into the default branch. Once that is merged, the checkbox next to the task item should be filled in.
 
+_Completed Milestones can be found at the bottom of this page._
+
+#### Necessary constraints not currently in schema - May need to implement in a later milestone due to time constraints
+
+*	[ ] Major.Name should be unique case-insensitively
+*	[x] Any uniqueness check on `SchoolIssuedID` should be case-insensitive
+*	[ ] Any uniqueness check on `Section.CRN` should be case-insensitive
+*	[x] `SchoolIssuedID` should be unique among Student and Instructors
+*	[x] `SchoolIssuedID` should not contain characters that are not allowed in SQL identifiers
+
+#### Other Nice-to-haves - May need to implement in a later milestone due to time constraints
+
+*	[ ] Script to drop all functions - **To be implemented in M7**
+
+## M7
+
+Requirements that need Middleware
+* 	3 
+* 	[ ] Authentication - **Figueroa**
+ * 	5.1 (Read) - **Middleton**
+* 	[ ] Expand existing /years endpoint to also return student years when called by a student, and all institutional years when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing) 
+ * 	5.2 (Read) - **DaSilva**
+* 	[ ] Expand existing /seasons endpoint to also return student season when called by a student, and all institutional seasons for the given year when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing)
+ * 	~11.6 (Read)~ - **Write only feature**
+ * 	11.7.1 (Read) - **Figueroa**
+* 	[ ] Add new /sectionreport endpoint that returns a filtered list of sections. Sections may be filtered in several manners: “mysections” (final name pending) returns sections that the user instructs/is enrolled in. Reports can also be filtered by term. In any case, the total number of sections retrieved may be optionally limited to reduce server/client load; an offset may be given to retrieve the next set of results.
+ * 	11.7.2 (Read) - **Middleton**
+*	[ ] Add new /sectionschedule end point that returns an array of days that that the section will be held given a section id. Will use `significantDate` information to omit days where classes are not held (holidays, etc.)
+ * 	15 (Write) - **DaSilva**
+*	[ ] Add new endpoint that takes in a .csv file containing a section roster to batch import student enrollment information and registers students for the section indicated in the call.
+
+### DB Functions needed
+
+- [x] getTermSectionsReport - **Middleton**
+- [ ] getStudentSections - **Middleton**
+- [x] getInstructorIDByIssuedID - **Figueroa**
+
+### Other changes
+
+- [ ] Add 3 functions added to DB during M6 and an additional 3 during M7 and to Gradebook API - **Figueroa**
+- [ ] Update `significantDate` schema (conceptual, logical, physical) - **Figueroa**
+- [ ] Update logical schema to note new constraints implemented via triggers - **Figueroa**
+- [ ] Script to drop all defined functions - **DaSilva**
+
+## M8
+
+Requirements that need UI
+
+At this point, tasks are being left in a general manner to allow for flexibility in how the design and implementation approach will proceed. More details to these tasks may be added during the two preceding milestones.
+
+ * 	5.1 (Read)
+*	[ ] Design
+*	[ ] Implementation
+ * 	5.1.3 (Read)
+*	[ ] Design
+*	[ ] Implementation
+ * 	5.2 (Read)	
+*	[ ] Design
+*	[ ] Implementation
+ * 	5.2.4 (Read)
+*	[ ] Design
+*	[ ] Implementation
+ * 	11.6 (Read)
+*	[ ] Design
+*	[ ] Implementation
+ * 	11.7.1 (Read)
+*	[ ] Design
+*	[ ] Implementation
+ * 	11.7.2 (Read)
+*	[ ] Design
+*	[ ] Implementation
+ * 	15 (Write)
+*	[ ] Design
+*	[ ] Implementation
+
+## Completed Milestones
+
 ## M6
 Add group roles to Gradebook
 For development purposes, role names will have an alpha_ prefix. This prefix should be removed before release. These roles should be assigned to users when they are created (for example, inside the function addStudent().
@@ -82,7 +159,7 @@ Implement DB Functions (with unit tests where appropriate)
 * 	[x] getTermInstructorCount(termID) - **DaSilva**
 * 	[x] getTermStudentCount(termID) - **Middleton**
 * 	[x] getTermSections(termID) - **Middleton**
-* 	[ ] getTermSectionsReport(termID) - **Figueroa**
+* 	[x] getTermSectionsReport(termID) - **Figueroa**
 * 	[x] addCourse(name, defaultTitle) - **DaSilva**
 * 	[x] changeCourseDefaultTitle(courseName) - **DaSilva**
 * 	[x] searchCourseTitle(title) - **DaSilva**
@@ -111,76 +188,3 @@ Implement DB Functions (with unit tests where appropriate)
 *	[x] getInstructorName(instructorID) - **Middleton**
 *	[x] isValidSQLID(VARCHAR) - **Figueroa**
 *	[x] checkUniqueSchoolID(VARCHAR(50)) - **Figueroa**
-
-#### Necessary constraints not currently in schema - May need to implement in a later milestone due to time constraints
-
-*	[ ] Major.Name should be unique case-insensitively
-*	[x] Any uniqueness check on `SchoolIssuedID` should be case-insensitive
-*	[ ] Any uniqueness check on `Section.CRN` should be case-insensitive
-*	[x] `SchoolIssuedID` should be unique among Student and Instructors
-*	[x] `SchoolIssuedID` should not contain characters that are not allowed in SQL identifiers
-
-#### Other Nice-to-haves - May need to implement in a later milestone due to time constraints
-
-*	[ ] Script to drop all functions - **To be implemented in M7**
-
-## M7
-
-Requirements that need Middleware
-* 	3 
-* 	[ ] Authentication - **Figueroa**
- * 	5.1 (Read) - **Middleton**
-* 	[ ] Expand existing /years endpoint to also return student years when called by a student, and all institutional years when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing) 
- * 	5.2 (Read) - **DaSilva**
-* 	[ ] Expand existing /seasons endpoint to also return student season when called by a student, and all institutional seasons for the given year when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing)
- * 	~11.6 (Read)~ - **Write only feature**
- * 	11.7.1 (Read) - **Figueroa**
-* 	[ ] Add new /sectionreport endpoint that returns a filtered list of sections. Sections may be filtered in several manners: “mysections” (final name pending) returns sections that the user instructs/is enrolled in. Reports can also be filtered by term. In any case, the total number of sections retrieved may be optionally limited to reduce server/client load; an offset may be given to retrieve the next set of results.
- * 	11.7.2 (Read) - **Middleton**
-*	[ ] Add new /sectionschedule end point that returns an array of days that that the section will be held given a section id. Will use `significantDate` information to omit days where classes are not held (holidays, etc.)
- * 	15 (Write) - **DaSilva**
-*	[ ] Add new endpoint that takes in a .csv file containing a section roster to batch import student enrollment information and registers students for the section indicated in the call.
-
-### DB Functions needed
-
-- [x] getTermSectionsReport - **Middleton**
-- [ ] getStudentSections - **Middleton**
-- [x] getInstructorIDByIssuedID - **Figueroa**
-
-### Other changes
-
-- [ ] Add 3 functions added to DB during M6 and an additional 3 during M7 and to Gradebook API - **Figueroa**
-- [ ] Update `significantDate` schema (conceptual, logical, physical) - **Figueroa**
-- [ ] Update logical schema to note new constraints implemented via triggers - **Figueroa**
-- [ ] Script to drop all defined functions - **DaSilva**
-
-## M8
-
-Requirements that need UI
-
-At this point, tasks are being left in a general manner to allow for flexibility in how the design and implementation approach will proceed. More details to these tasks may be added during the two preceding milestones.
-
- * 	5.1 (Read)
-*	[ ] Design
-*	[ ] Implementation
- * 	5.1.3 (Read)
-*	[ ] Design
-*	[ ] Implementation
- * 	5.2 (Read)	
-*	[ ] Design
-*	[ ] Implementation
- * 	5.2.4 (Read)
-*	[ ] Design
-*	[ ] Implementation
- * 	11.6 (Read)
-*	[ ] Design
-*	[ ] Implementation
- * 	11.7.1 (Read)
-*	[ ] Design
-*	[ ] Implementation
- * 	11.7.2 (Read)
-*	[ ] Design
-*	[ ] Implementation
- * 	15 (Write)
-*	[ ] Design
-*	[ ] Implementation
