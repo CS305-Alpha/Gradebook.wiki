@@ -20,7 +20,7 @@ Requirements that need Middleware
  * 	5.1 (Read) - **Middleton**
 * 	[x] Expand existing /years endpoint to also return student years when called by a student, and all institutional years when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing) 
  * 	5.2 (Read) - **DaSilva**
-* 	[ ] Expand existing /seasons endpoint to also return student season when called by a student, and all institutional seasons for the given year when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing)
+* 	[x] Expand existing /seasons endpoint to also return student season when called by a student, and all institutional seasons for the given year when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing)
  * 	~11.6 (Read)~ - **Write only feature**
  * 	11.7.1 (Read) - **Figueroa**
 * 	[ ] Add new /sectionreport endpoint that returns a filtered list of sections. Sections may be filtered in several manners: “mysections” (final name pending) returns sections that the user instructs/is enrolled in. Reports can also be filtered by term. In any case, the total number of sections retrieved may be optionally limited to reduce server/client load; an offset may be given to retrieve the next set of results.
@@ -29,19 +29,19 @@ Requirements that need Middleware
  * 	15 (Write) - **DaSilva**
 *	[x] Add new endpoint that takes in a .csv file containing a section roster to batch import student enrollment information and registers students for the section indicated in the call.
 
-### DB Functions needed
+### New DB Functions needed
 
 - [x] getTermSectionsReport - **Middleton**
 - [x] getStudentSections - **Middleton**
 - [x] getInstructorIDByIssuedID - **Figueroa**
-- [ ] getScheduleDates(sectionID)  _(new signature)_ - **Middleton**
+- [x] getScheduleDates(sectionID)  _(new signature)_ - **Middleton**
 
 ### Other changes
 
 - [ ] Add 3 functions added to DB during M6 and an additional 3 during M7 and to Gradebook API - **Figueroa**
 - [ ] Update `significantDate` schema (conceptual, logical, physical) - **Figueroa**
 - [ ] Update logical schema to note new constraints implemented via triggers - **Figueroa**
-- [ ] Script to drop all defined functions - **DaSilva**
+- [x] Script to drop all defined functions - **DaSilva**
 
 ## M8
 
