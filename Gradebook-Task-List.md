@@ -39,8 +39,8 @@ Requirements that need Middleware
 ### Other changes
 
 - [x] Add 3 functions added to DB during M6 and an additional 3 during M7 and to Gradebook API - **Middleton**
-- [x] Update `significantDate` schema (conceptual, logical, physical) - **Middleton**
-- [ ] Update logical schema to note new constraints implemented via triggers - **Figueroa**
+- [x] Update `significantDate` schema (conceptual, logical, physical) - **Figueroa**
+- [x] Update logical schema to note new constraints implemented via triggers - **Figueroa**
 - [x] Update API for `getSignificantDates()` to match new schema of `SignficiantDate` table  - **Middleton**
 - [x] Script to drop all defined functions - **DaSilva**
 
