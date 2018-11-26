@@ -12,38 +12,6 @@ _Completed Milestones can be found at the bottom of this page._
 *	[x] `SchoolIssuedID` should be unique among Student and Instructors
 *	[x] `SchoolIssuedID` should not contain characters that are not allowed in SQL identifiers
 
-## M7
-
-Requirements that need Middleware
-* 	3 
-* 	[ ] Authentication - **Figueroa**
- * 	5.1 (Read) - **Middleton**
-* 	[x] Expand existing /years endpoint to also return student years when called by a student, and all institutional years when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing) 
- * 	5.2 (Read) - **DaSilva**
-* 	[x] Expand existing /seasons endpoint to also return student season when called by a student, and all institutional seasons for the given year when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing)
- * 	~11.6 (Read)~ - **Write only feature**
- * 	11.7.1 (Read) - **Figueroa**
-* 	[x] Add new /sectionreport endpoint that returns a filtered list of sections. Sections may be filtered in several manners: “mysections” (final name pending) returns sections that the user instructs/is enrolled in. Reports can also be filtered by term. In any case, the total number of sections retrieved may be optionally limited to reduce server/client load; an offset may be given to retrieve the next set of results.
- * 	11.7.2 (Read) - **Middleton**
-*	[x] Add new /sectionschedule end point that returns an array of days that that the section will be held given a section id. Will use `significantDate` information to omit days where classes are not held (holidays, etc.)
- * 	15 (Write) - **DaSilva**
-*	[x] Add new endpoint that takes in a .csv file containing a section roster to batch import student enrollment information and registers students for the section indicated in the call.
-
-### New DB Functions needed
-
-- [x] getTermSectionsReport - **Middleton**
-- [x] getStudentSections - **Middleton**
-- [x] getInstructorIDByIssuedID - **Figueroa**
-- [x] getScheduleDates(sectionID)  _(new signature)_ - **Middleton**
-
-### Other changes
-
-- [x] Add 3 functions added to DB during M6 and an additional 3 during M7 and to Gradebook API - **Middleton**
-- [x] Update `significantDate` schema (conceptual, logical, physical) - **Figueroa**
-- [x] Update logical schema to note new constraints implemented via triggers - **Figueroa**
-- [x] Update API for `getSignificantDates()` to match new schema of `SignficiantDate` table  - **Middleton**
-- [x] Script to drop all defined functions - **DaSilva**
-
 ## M8
 
 Requirements that need UI
@@ -186,3 +154,35 @@ Implement DB Functions (with unit tests where appropriate)
 *	[x] getInstructorName(instructorID) - **Middleton**
 *	[x] isValidSQLID(VARCHAR) - **Figueroa**
 *	[x] checkUniqueSchoolID(VARCHAR(50)) - **Figueroa**
+
+## M7
+
+Requirements that need Middleware
+* 	3 
+* 	[x] Authentication - **Figueroa**
+ * 	5.1 (Read) - **Middleton**
+* 	[x] Expand existing /years endpoint to also return student years when called by a student, and all institutional years when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing) 
+ * 	5.2 (Read) - **DaSilva**
+* 	[x] Expand existing /seasons endpoint to also return student season when called by a student, and all institutional seasons for the given year when no student/instructor id is provided. (Requires corresponding change to UI that can be assumed to have been made/manually provided during testing)
+ * 	~11.6 (Read)~ - **Write only feature**
+ * 	11.7.1 (Read) - **Figueroa**
+* 	[x] Add new /sectionreport endpoint that returns a filtered list of sections. Sections may be filtered in several manners: “mysections” (final name pending) returns sections that the user instructs/is enrolled in. Reports can also be filtered by term. In any case, the total number of sections retrieved may be optionally limited to reduce server/client load; an offset may be given to retrieve the next set of results.
+ * 	11.7.2 (Read) - **Middleton**
+*	[x] Add new /sectionschedule end point that returns an array of days that that the section will be held given a section id. Will use `significantDate` information to omit days where classes are not held (holidays, etc.)
+ * 	15 (Write) - **DaSilva**
+*	[x] Add new endpoint that takes in a .csv file containing a section roster to batch import student enrollment information and registers students for the section indicated in the call.
+
+### New DB Functions needed
+
+- [x] getTermSectionsReport - **Middleton**
+- [x] getStudentSections - **Middleton**
+- [x] getInstructorIDByIssuedID - **Figueroa**
+- [x] getScheduleDates(sectionID)  _(new signature)_ - **Middleton**
+
+### Other changes
+
+- [x] Add 3 functions added to DB during M6 and an additional 3 during M7 and to Gradebook API - **Middleton**
+- [x] Update `significantDate` schema (conceptual, logical, physical) - **Figueroa**
+- [x] Update logical schema to note new constraints implemented via triggers - **Figueroa**
+- [x] Update API for `getSignificantDates()` to match new schema of `SignficiantDate` table  - **Middleton**
+- [x] Script to drop all defined functions - **DaSilva**
